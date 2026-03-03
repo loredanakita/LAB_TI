@@ -138,7 +138,8 @@ namespace lab1
             bool correct = false;
             for (int i = 0; i < text.Length; i++)
             {
-                if (text[i] >= 'а' && text[i] <= 'я' || text[i] >= 'А' && text[i] <= 'Я')
+                if (text[i] >= 'а' && text[i] <= 'я' || text[i] >= 'А' && text[i] <= 'Я' 
+                    || text[i] == 'Ё' || text[i] == 'ё')
                 {
                     correct = true;
                     break;

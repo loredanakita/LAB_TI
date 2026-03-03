@@ -107,8 +107,10 @@
             // 
             text2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             text2.Location = new Point(27, 293);
+            text2.Multiline = true;
             text2.Name = "text2";
-            text2.Size = new Size(685, 37);
+            text2.ScrollBars = ScrollBars.Vertical;
+            text2.Size = new Size(685, 31);
             text2.TabIndex = 14;
             // 
             // label4
@@ -125,8 +127,10 @@
             // 
             text1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             text1.Location = new Point(27, 208);
+            text1.Multiline = true;
             text1.Name = "text1";
-            text1.Size = new Size(685, 37);
+            text1.ScrollBars = ScrollBars.Vertical;
+            text1.Size = new Size(685, 31);
             text1.TabIndex = 12;
             // 
             // label3
@@ -191,8 +195,10 @@
             // 
             keyText.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             keyText.Location = new Point(27, 122);
+            keyText.Multiline = true;
             keyText.Name = "keyText";
-            keyText.Size = new Size(685, 37);
+            keyText.ScrollBars = ScrollBars.Vertical;
+            keyText.Size = new Size(685, 31);
             keyText.TabIndex = 2;
             // 
             // label2
@@ -254,8 +260,10 @@
             // 
             text2_2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             text2_2.Location = new Point(29, 294);
+            text2_2.Multiline = true;
             text2_2.Name = "text2_2";
-            text2_2.Size = new Size(685, 37);
+            text2_2.ScrollBars = ScrollBars.Vertical;
+            text2_2.Size = new Size(685, 31);
             text2_2.TabIndex = 26;
             // 
             // label5
@@ -272,8 +280,10 @@
             // 
             text1_2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             text1_2.Location = new Point(29, 209);
+            text1_2.Multiline = true;
             text1_2.Name = "text1_2";
-            text1_2.Size = new Size(685, 37);
+            text1_2.ScrollBars = ScrollBars.Vertical;
+            text1_2.Size = new Size(685, 31);
             text1_2.TabIndex = 24;
             // 
             // label6
@@ -338,8 +348,10 @@
             // 
             key_2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, 204);
             key_2.Location = new Point(29, 123);
+            key_2.Multiline = true;
             key_2.Name = "key_2";
-            key_2.Size = new Size(685, 37);
+            key_2.ScrollBars = ScrollBars.Vertical;
+            key_2.Size = new Size(685, 31);
             key_2.TabIndex = 18;
             // 
             // label7

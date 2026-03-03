@@ -45,11 +45,14 @@ namespace lab1
             char[] newText = new char[text.Length];
             for (int i = 0; i < text.Length; i++)
             {
-                char next = Convert.ToChar(text[i] + k);
-                if (next == ('Ё' + 1))
-                    newText[i] = Convert.ToChar('Е' + k);
+                if (text[i] == 'Я')
+                    newText[i] = 'А';
                 else
-                    newText[i] = next;
+                    for (int j = 0; j < Alphabet.Length; j++)
+                    {
+                        if (text[i] == Alphabet[j])
+                            newText[i] = Alphabet[j + 1];
+                    }
             }
             string result = new string(newText);
             return result;
@@ -144,7 +147,8 @@ namespace lab1
             bool correct = false;
             for (int i = 0; i < text.Length; i++)
             {
-                if (text[i] >= 'а' && text[i] <= 'я' || text[i] >= 'А' && text[i] <= 'Я')
+                if (text[i] >= 'а' && text[i] <= 'я' || text[i] >= 'А' && text[i] <= 'Я'
+                    || text[i] == 'Ё' || text[i] == 'ё')
                 {
                     correct = true;
                     break;
